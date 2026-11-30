@@ -95,7 +95,7 @@ Then open http://localhost:8000
 - Timeline: May 2024 founded · Sept 2024 club at California High · Nov 2024 first drive · May 2025 first outreach (Paraguay) · July 2025 second drive · Dec 2025 third drive · March 2026 Livermore giveback · June 2026 Shoes for Senegal · Nov 2026 planning refurbishing
 - Founding month confirmed: May 2024. Quotes approved; mom is attributed as "Livermore Giveback mom"; school is California High School; "about 5 countries" confirmed
 - Instagram: @sports.beyond.borders (no X/Twitter account)
-- Verified numbers only: $12K+ equipment donated; ~5 countries (named: USA, Senegal, Paraguay, Peru); 40+ pairs of cleats in the photo; founded 2024. Do not invent other stats, quotes, dates, or financials
+- Verified numbers only: $13K+ equipment donated; ~5 countries (named: USA, Senegal, Paraguay, Peru); 40+ pairs of cleats in the photo; founded 2024. Do not invent other stats, quotes, dates, or financials
 
 ## Responsive Breakpoints
 - 1024px: story goes single column; values stack; program details single column; 2-col grids
